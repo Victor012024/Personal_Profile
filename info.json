@@ -1,0 +1,23 @@
+[
+  {
+    "name": "Akpan Victor",
+    "about": "I’m a front-end developer and Computer Science student. I enjoy learning new things, working on creative projects, and exploring technology in fun ways.",
+    "hobbies": [
+      "Listening to Music",
+      "Going to the gym",
+      "Watching movies and tech content",
+      "Exploring new coding ideas",
+      "Hanging out with friends"
+    ],
+    "Skills": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "React",
+      "TypeScript"
+    ],
+    "contact": {
+      "phone": "+234-703-896-5706"
+    }
+  }
+]

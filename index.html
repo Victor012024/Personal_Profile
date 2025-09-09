@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Personal Profile</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+  </head>
+  <body>
+    <div class="nav">
+      <nav class="nav-bar hidden">
+        <ul>
+          <li class="active">Home</li>
+          <li>About</li>
+          <li>Contact Me</li>
+        </ul>
+      </nav>
+      <div class="hamburger">
+        <div class="ham"></div>
+        <div class="ham"></div>
+        <div class="ham"></div>
+      </div>
+    </div>
+    <div class="container">
+      <div class="layout"></div>
+      <main>
+        <div class="home-page" data-aos="fade-left">
+          <h1>
+            Welcome! I'm <span>Akpan Victor,</span> a Computer science student
+            and here's a quick look at who i am and what i do.
+          </h1>
+        </div>
+      </main>
+    </div>
+    <div class="About-profile hidden"></div>
+    <div class="contact-profile hidden"></div>
+    <script src="script.js"></script>
+    <script>
+      AOS.init();
+    </script>
+  </body>
+</html>
